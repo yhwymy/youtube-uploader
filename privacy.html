@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy / 隐私权政策 — uploader</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 36px auto;
+      padding: 0 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 26px;
+    }
+    .meta {
+      font-size: 13px;
+      color: #64748b;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 18px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 5px;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      margin-bottom: 16px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a href="./">&larr; Back to Home / 返回首页</a>
+    </div>
+    <div class="card">
+      <h1>Privacy Policy / 隐私权政策</h1>
+      <div class="meta">Application / 应用名称: <strong>uploader</strong> &middot; Last Updated / 更新日期: <strong>2026-12-17</strong></div>
+
+      <h2>1. Overview &amp; Scope / 应用用途与适用范围</h2>
+      <p>
+        <strong>uploader</strong> is a personal command-line utility designed to help the authorized user upload video files from their local device to their own YouTube channel and verify upload status. This Privacy Policy describes how the application accesses, uses, stores, and protects Google user data.
+      </p>
+      <p>
+        <strong>uploader</strong> 是一款面向个人的命令行工具，用于帮助授权用户将本地设备上的视频文件上传至其本人的 YouTube 频道并核验上传状态。本隐私权政策说明本应用如何访问、使用、存储及保护 Google 用户数据。
+      </p>
+
+      <h2>2. Google User Data Accessed / 访问的 Google 用户数据范围</h2>
+      <p>
+        When you authorize <strong>uploader</strong> via Google OAuth 2.0, the application requests access strictly to the YouTube Data API scopes needed to:
+      </p>
+      <ul>
+        <li>Upload video files and associated metadata (title, description, privacy status) to your own YouTube channel (<code>youtube.upload</code>).</li>
+        <li>Read your own YouTube channel information and uploaded video processing/privacy status (<code>youtube</code> / <code>youtubepartner</code> as requested by the CLI tool).</li>
+      </ul>
+      <p>
+        当您通过 Google OAuth 2.0 授权 <strong>uploader</strong> 时，本应用仅请求执行以下操作所需的 YouTube Data API 权限：将视频文件及标题、简介、隐私状态等元数据上传至您的个人频道，以及读取您本人频道和已上传视频的处理与隐私状态。本应用不访问 Gmail、Google Drive、联系人或其他无关 Google 服务的数据。
+      </p>
+
+      <h2>3. Data Storage, Sharing &amp; Protection / 数据存储、共享与保护</h2>
+      <ul>
+        <li><strong>Local-only token storage / 仅本地存储：</strong> OAuth 2.0 credentials and refresh/access tokens are stored solely on your local machine in restricted-permission configuration files. They are never transmitted to any developer-operated or third-party server. / OAuth 2.0 凭据与访问令牌仅保存在您本地设备的受限权限配置文件中，绝不上传至任何开发者或第三方服务器。</li>
+        <li><strong>No selling or third-party sharing / 不出售且不共享：</strong> We do not sell, rent, trade, or transfer any Google user data or uploaded content to third parties. Data is communicated solely between your local device and official Google/YouTube API endpoints over HTTPS. / 我们不会向任何第三方出售、出租、交易或转移任何 Google 用户数据；所有接口通信仅发生在您的本地设备与 Google/YouTube 官方 HTTPS 接口之间。</li>
+        <li><strong>No analytics or advertising / 无追踪与广告：</strong> The application does not use cookies, tracking pixels, telemetry, or advertising SDKs. / 本应用不使用任何分析追踪、广告 SDK 或行为收集机制。</li>
+      </ul>
+
+      <h2>4. Google API Services User Data Policy (Limited Use) / 合规声明</h2>
+      <p>
+        <strong>uploader</strong>'s use and transfer to any other app of information received from Google APIs will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </p>
+      <p>
+        <strong>uploader</strong> 对从 Google API 获取的信息的使用与处理严格遵守《Google API 服务用户数据政策》（包括“有限使用 / Limited Use”要求）。
+      </p>
+
+      <h2>5. Revocation &amp; Data Deletion / 权限撤销与数据删除</h2>
+      <p>
+        You may revoke <strong>uploader</strong>'s access to your Google account at any time by visiting
+        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions (myaccount.google.com/permissions)</a>
+        and removing access for <strong>uploader</strong>, and you may delete the local OAuth token file from your device to permanently remove stored credentials.
+      </p>
+      <p>
+        您可随时前往 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google 账号权限页面</a> 移除对 <strong>uploader</strong> 的授权，并删除本地设备上的令牌缓存文件，即可彻底清除所有本地授权凭据。
+      </p>
+
+      <h2>6. Contact / 联系方式</h2>
+      <p>
+        For questions about this Privacy Policy or the application, please contact the developer via the support email listed on the Google OAuth consent screen or open an issue at the project repository:
+        <a href="https://github.com/yhwymy/youtube-uploader" target="_blank" rel="noopener noreferrer">https://github.com/yhwymy/youtube-uploader</a>.
+      </p>
+      <p>
+        如对本隐私权政策或本应用有任何疑问，请通过 Google OAuth 同意屏幕上展示的支持邮箱与开发者联系，或在项目仓库 <a href="https://github.com/yhwymy/youtube-uploader" target="_blank" rel="noopener noreferrer">GitHub Issues</a> 中提交反馈。
+      </p>
+    </div>
+  </div>
+</body>
+</html>

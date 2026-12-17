@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>uploader — Personal YouTube Video Upload Tool</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin: 24px 0 10px;
+      font-size: 18px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: #fff;
+    }
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .btn.primary:hover {
+      background: var(--accent-hover);
+    }
+    footer {
+      margin-top: 20px;
+      font-size: 13px;
+      color: #64748b;
+      text-align: center;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="badge">Personal CLI Utility / 个人命令行工具</div>
+      <h1>uploader</h1>
+      <p>
+        <strong>uploader</strong> is a personal command-line utility used to upload and manage video files on the authorized user's own YouTube channel directly from a local device.
+      </p>
+      <p>
+        <strong>uploader</strong> 是一款用于个人设备的命令行工具，仅用于将本地视频文件上传并管理至授权用户本人的 YouTube 频道。
+      </p>
+
+      <h2>What It Does / 功能说明</h2>
+      <ul>
+        <li>Uploads local video files (such as MP4 recordings or personal media) to the user's own YouTube channel via the official YouTube Data API v3. / 通过官方 YouTube Data API v3 将本地视频上传到用户本人频道。</li>
+        <li>Reads basic channel and uploaded video status so the user can verify upload completion and privacy settings. / 查询本人频道及已上传视频的处理与隐私状态。</li>
+        <li>Runs locally on the user's device; OAuth tokens stay strictly on the local machine. / 完全在本地设备运行，OAuth 授权令牌仅保存在本地。</li>
+      </ul>
+
+      <h2>Data &amp; Privacy / 数据与隐私</h2>
+      <p>
+        This tool does not operate any external backend server, does not collect analytics or telemetry, and does not sell or share Google user data with any third party. You can revoke access at any time from your Google Account Permissions page.
+      </p>
+      <p>
+        本工具不架设任何外部后台服务器，不收集统计或遥测数据，也不会向任何第三方出售或共享 Google 用户数据。您可随时在 Google 账号权限管理页撤销授权。
+      </p>
+
+      <div class="nav">
+        <a class="btn primary" href="./privacy.html">Privacy Policy / 隐私权政策</a>
+        <a class="btn" href="./terms.html">Terms of Service / 服务条款</a>
+        <a class="btn" href="https://github.com/yhwymy/youtube-uploader" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+      </div>
+    </div>
+    <footer>
+      App Name: <strong>uploader</strong> &middot;
+      <a href="./privacy.html">Privacy Policy</a> &middot;
+      <a href="./terms.html">Terms of Service</a>
+    </footer>
+  </div>
+</body>
+</html>
